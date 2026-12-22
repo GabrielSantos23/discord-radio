@@ -2,3 +2,5 @@ discord.py[voice]
 # o davey 0.2 deixa o bot mudo com o discord.py 2.7.1 (Rapptz/discord.py#10548)
 davey<0.2
 yt-dlp[default,deno]
+# o Windows não traz a lista de fusos horários
+tzdata; sys_platform == "win32"
