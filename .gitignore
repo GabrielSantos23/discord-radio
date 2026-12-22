@@ -1,0 +1,6 @@
+.env
+*.json
+cache/
+__pycache__/
+venv/
+SERVIDOR.md
